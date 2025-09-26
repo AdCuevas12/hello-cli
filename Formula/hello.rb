@@ -1,8 +1,8 @@
 class Hello < Formula
   desc "A simple 'hello world' program"
-  homepage "https://github.com/AdCuevas12/hello-cli"
-  url "https://github.com/AdCuevas12/hello-cli/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "b1ff67386f4aa6a24f2dff0c716ed7c5c9a9e57d99d8a1d22e1deccb57075f34"
+  homepage "https://github.com/AdCuevas12/homebrew-hello-cli"
+  url "https://github.com/AdCuevas12/homebrew-hello-cli/archive/refs/tags/v1.0.1.tar.gz"
+  sha256 "4c1e7715667a5226cbb3beadaa8c491b9743e7ff0c2a7246ddcdae324bdb6fdf"
   license "MIT"
 
   def install
